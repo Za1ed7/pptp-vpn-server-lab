@@ -1,0 +1,4 @@
+# Example values transcribed from the submitted lab report.
+# Legacy PPTP configuration: educational use only.
+localip 10.0.0.1
+remoteip 10.0.0.2-254
