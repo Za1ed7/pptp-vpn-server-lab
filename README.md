@@ -13,6 +13,42 @@ This repository documents a legacy Point-to-Point Tunneling Protocol (PPTP) VPN 
 - Enable IPv4 forwarding and add a NAT `MASQUERADE` rule on the reported external interface `enp0s3`.
 - Verify the `pptpd` service, TCP port `1723`, a Windows PPTP client, ping to the tunnel endpoint, and external connectivity.
 
+## Installation and configuration evidence
+
+The following report captures are linked to the corresponding lab stages. They document the historical exercise; they are not instructions to deploy PPTP in production.
+
+### Package installation
+
+![Ubuntu package installation for pptpd and ppp](screenshots/01-pptp-package-installation.png)
+
+### Address pool and client DNS
+
+The address-pool capture shows the reported server and client tunnel addresses. The DNS capture records the client resolver settings.
+
+![PPTP server and client address-pool configuration](screenshots/02-pptp-address-pool.png)
+
+![VPN client DNS configuration](screenshots/03-vpn-client-dns.png)
+
+### Authentication, forwarding, and NAT
+
+The account-file screenshot is redacted. The following captures document IPv4 forwarding and NAT masquerading.
+
+![Redacted CHAP secrets example](screenshots/04-chap-secrets-redacted.png)
+
+![IPv4 forwarding configuration](screenshots/05-ipv4-forwarding.png)
+
+![NAT masquerade rule](screenshots/06-nat-masquerade.png)
+
+### Service and Windows client validation
+
+![pptpd service status](screenshots/07-pptpd-service-status.png)
+
+![Redacted Windows PPTP client configuration](screenshots/08-windows-pptp-client-redacted.png)
+
+![Windows PPP adapter details](screenshots/09-windows-ppp-adapter.png)
+
+![VPN tunnel ping and traceroute results](screenshots/10-vpn-tunnel-ping-and-tracert.png)
+
 ## Repository layout
 
 ```text
